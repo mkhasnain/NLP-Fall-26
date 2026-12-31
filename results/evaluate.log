@@ -1,0 +1,121 @@
+TF-IDF + LogReg {'n': 4418, 'accuracy': 0.9893617021276596, 'precision': 0.991391028545537, 'recall': 0.9873646209386282, 'f1': 0.989373728238752, 'macro_f1': 0.9893616885018822, 'fpr': 0.00862851952770209, 'tn': 2183, 'fp': 19, 'fn': 28, 'tp': 2188, 'roc_auc': 0.9992927745370962, 'acc_ci95': [0.9864191942055228, 0.9925305568130376], 'ms_per_text_incl_load': 0.8094720356925249}
+TF-IDF + SVM {'n': 4418, 'accuracy': 0.9891353553644183, 'precision': 0.9913871260199456, 'recall': 0.9869133574007221, 'f1': 0.989145183175034, 'macro_f1': 0.9891353464583824, 'fpr': 0.00862851952770209, 'tn': 2183, 'fp': 19, 'fn': 29, 'tp': 2187, 'roc_auc': 0.9993335563009669, 'acc_ci95': [0.9861928474422815, 0.992077863286555], 'ms_per_text_incl_load': 0.46342220064632056}
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:   2%|▏         | 2/104 [00:00<00:08, 11.99it/s]Loading weights:   8%|▊         | 8/104 [00:00<00:06, 14.80it/s]Loading weights:  10%|▉         | 10/104 [00:00<00:07, 11.88it/s]Loading weights:  16%|█▋        | 17/104 [00:01<00:04, 19.01it/s]Loading weights:  19%|█▉        | 20/104 [00:01<00:04, 17.03it/s]Loading weights:  21%|██        | 22/104 [00:01<00:05, 14.95it/s]Loading weights: 100%|██████████| 104/104 [00:01<00:00, 71.02it/s]
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 15/104 [00:00<00:00, 129.34it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 569.74it/s]
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:  31%|███       | 32/104 [00:00<00:00, 239.93it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 757.00it/s]
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:  20%|██        | 21/104 [00:00<00:00, 179.24it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 661.03it/s]
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 44/104 [00:00<00:00, 395.03it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 725.79it/s]
+DistilBERT {'n': 4418, 'accuracy': 0.9938886373924853, 'precision': 0.9919101123595505, 'recall': 0.9959386281588448, 'f1': 0.9939202882233731, 'macro_f1': 0.9938884717567378, 'fpr': 0.008174386920980926, 'tn': 2184, 'fp': 18, 'fn': 9, 'tp': 2207, 'roc_auc': 0.9997034612446183, 'acc_ci95': [0.9916251697600724, 0.9959257582616569], 'ms_per_text_incl_load': 16.42421949713842}
+external_overall
+        model dataset     n  accuracy  precision  recall     f1    fpr  roc_auc
+0      logreg     HC3  4000     0.822      0.864   0.763  0.810  0.120    0.896
+1      logreg    RAID  7040     0.663      0.726   0.523  0.608  0.197    0.718
+2         svm     HC3  4000     0.824      0.878   0.754  0.811  0.105    0.900
+3         svm    RAID  7040     0.669      0.739   0.521  0.611  0.184    0.722
+4  distilbert     HC3  4000     0.916      0.949   0.878  0.912  0.048    0.965
+5  distilbert    RAID  7040     0.700      0.843   0.491  0.620  0.092    0.758
+external
+         model dataset       domain    n  accuracy  precision  recall     f1    fpr  roc_auc
+0       logreg     HC3      finance  800     0.779      0.875   0.650  0.746  0.092    0.873
+1       logreg     HC3     medicine  800     0.876      0.816   0.972  0.887  0.220    0.973
+2       logreg     HC3      open_qa  800     0.752      0.904   0.565  0.695  0.060    0.876
+3       logreg     HC3  reddit_eli5  800     0.824      0.842   0.798  0.819  0.150    0.888
+4       logreg     HC3    wiki_csai  800     0.876      0.915   0.830  0.870  0.078    0.946
+5       logreg    RAID    abstracts  880     0.669      0.725   0.545  0.623  0.207    0.739
+6       logreg    RAID        books  880     0.648      0.624   0.743  0.678  0.448    0.759
+7       logreg    RAID         news  880     0.715      0.854   0.518  0.645  0.089    0.777
+8       logreg    RAID       poetry  880     0.652      0.715   0.507  0.593  0.202    0.705
+9       logreg    RAID      recipes  880     0.511      0.667   0.045  0.085  0.023    0.612
+10      logreg    RAID       reddit  880     0.652      0.720   0.498  0.589  0.193    0.677
+11      logreg    RAID      reviews  880     0.709      0.673   0.814  0.737  0.395    0.821
+12      logreg    RAID         wiki  880     0.747      0.958   0.516  0.671  0.023    0.822
+13         svm     HC3      finance  800     0.774      0.890   0.625  0.734  0.078    0.872
+14         svm     HC3     medicine  800     0.895      0.845   0.968  0.902  0.178    0.975
+15         svm     HC3      open_qa  800     0.756      0.912   0.568  0.700  0.055    0.882
+16         svm     HC3  reddit_eli5  800     0.818      0.847   0.775  0.809  0.140    0.888
+17         svm     HC3    wiki_csai  800     0.880      0.918   0.835  0.874  0.075    0.946
+18         svm    RAID    abstracts  880     0.674      0.734   0.545  0.626  0.198    0.737
+19         svm    RAID        books  880     0.666      0.645   0.739  0.689  0.407    0.761
+20         svm    RAID         news  880     0.719      0.864   0.520  0.650  0.082    0.783
+21         svm    RAID       poetry  880     0.661      0.732   0.509  0.601  0.186    0.709
+22         svm    RAID      recipes  880     0.510      0.622   0.052  0.096  0.032    0.613
+23         svm    RAID       reddit  880     0.651      0.735   0.473  0.575  0.170    0.673
+24         svm    RAID      reviews  880     0.719      0.686   0.809  0.742  0.370    0.820
+25         svm    RAID         wiki  880     0.748      0.954   0.520  0.674  0.025    0.823
+26  distilbert     HC3      finance  800     0.908      0.977   0.835  0.900  0.020    0.977
+27  distilbert     HC3     medicine  800     0.985      0.980   0.990  0.985  0.020    0.999
+28  distilbert     HC3      open_qa  800     0.819      0.892   0.725  0.800  0.088    0.886
+29  distilbert     HC3  reddit_eli5  800     0.916      0.930   0.900  0.915  0.068    0.970
+30  distilbert     HC3    wiki_csai  800     0.950      0.957   0.942  0.950  0.042    0.988
+31  distilbert    RAID    abstracts  880     0.781      0.905   0.627  0.741  0.066    0.838
+32  distilbert    RAID        books  880     0.712      0.702   0.739  0.720  0.314    0.796
+33  distilbert    RAID         news  880     0.723      0.962   0.464  0.626  0.018    0.830
+34  distilbert    RAID       poetry  880     0.593      0.956   0.195  0.325  0.009    0.841
+35  distilbert    RAID      recipes  880     0.506      1.000   0.011  0.022  0.000    0.776
+36  distilbert    RAID       reddit  880     0.720      0.837   0.548  0.662  0.107    0.767
+37  distilbert    RAID      reviews  880     0.793      0.796   0.789  0.792  0.202    0.853
+38  distilbert    RAID         wiki  880     0.768      0.968   0.555  0.705  0.018    0.839
+generator
+         model     generator    n  recall
+0       logreg       chatgpt  320   0.828
+1       logreg        cohere  320   0.331
+2       logreg   cohere-chat  320   0.506
+3       logreg          gpt2  320   0.238
+4       logreg          gpt3  320   0.350
+5       logreg          gpt4  320   0.741
+6       logreg    llama-chat  320   0.828
+7       logreg       mistral  320   0.238
+8       logreg  mistral-chat  320   0.778
+9       logreg           mpt  320   0.184
+10      logreg      mpt-chat  320   0.734
+11         svm       chatgpt  320   0.831
+12         svm        cohere  320   0.322
+13         svm   cohere-chat  320   0.494
+14         svm          gpt2  320   0.234
+15         svm          gpt3  320   0.359
+16         svm          gpt4  320   0.750
+17         svm    llama-chat  320   0.825
+18         svm       mistral  320   0.234
+19         svm  mistral-chat  320   0.772
+20         svm           mpt  320   0.178
+21         svm      mpt-chat  320   0.731
+22  distilbert       chatgpt  320   0.788
+23  distilbert        cohere  320   0.312
+24  distilbert   cohere-chat  320   0.525
+25  distilbert          gpt2  320   0.269
+26  distilbert          gpt3  320   0.503
+27  distilbert          gpt4  320   0.706
+28  distilbert    llama-chat  320   0.722
+29  distilbert       mistral  320   0.172
+30  distilbert  mistral-chat  320   0.728
+31  distilbert           mpt  320   0.125
+32  distilbert      mpt-chat  320   0.550
+truncated
+        model  words     n  accuracy  precision  recall     f1    fpr  roc_auc
+0      logreg     25  4418     0.715      0.942   0.460  0.618  0.029    0.880
+1      logreg     50  4418     0.804      0.967   0.630  0.763  0.021    0.946
+2      logreg    100  4418     0.909      0.981   0.835  0.902  0.016    0.986
+3         svm     25  4418     0.723      0.947   0.474  0.632  0.027    0.882
+4         svm     50  4418     0.811      0.966   0.647  0.775  0.023    0.947
+5         svm    100  4418     0.914      0.980   0.846  0.908  0.017    0.987
+6  distilbert     25  4418     0.707      0.955   0.437  0.599  0.021    0.901
+7  distilbert     50  4418     0.849      0.984   0.711  0.826  0.011    0.968
+8  distilbert    100  4418     0.956      0.978   0.934  0.955  0.021    0.994
+by_length
+         model         group     n  accuracy  precision  recall     f1    fpr
+0       logreg  100-200Words  1620     0.985      0.991   0.979  0.985  0.009
+1       logreg   20-100Words   476     0.979      0.979   0.979  0.979  0.021
+2       logreg  200-300Words  1371     0.995      0.996   0.994  0.995  0.004
+3       logreg     300+Words   951     0.994      0.992   0.996  0.994  0.009
+4          svm  100-200Words  1620     0.986      0.993   0.979  0.986  0.007
+5          svm   20-100Words   476     0.979      0.979   0.979  0.979  0.021
+6          svm  200-300Words  1371     0.993      0.994   0.993  0.993  0.006
+7          svm     300+Words   951     0.994      0.992   0.996  0.994  0.009
+8   distilbert  100-200Words  1620     0.990      0.985   0.995  0.990  0.015
+9   distilbert   20-100Words   476     0.981      0.979   0.983  0.981  0.021
+10  distilbert  200-300Words  1371     1.000      1.000   1.000  1.000  0.000
+11  distilbert     300+Words   951     0.998      0.998   0.998  0.998  0.002
+{'n': 4418, 'accuracy': 0.560208239022182, 'precision': 0.5561959654178674, 'recall': 0.6096570397111913, 'f1': 0.5817007534983853, 'macro_f1': 0.5590441252579018, 'fpr': 0.4895549500454133, 'tn': 1124, 'fp': 1078, 'fn': 865, 'tp': 1351}
+[{'a': 'logreg', 'b': 'svm', 'only_a_right': 5, 'only_b_right': 4, 'p': 1.0}, {'a': 'logreg', 'b': 'distilbert', 'only_a_right': 20, 'only_b_right': 40, 'p': 0.01348929373119186}, {'a': 'svm', 'b': 'distilbert', 'only_a_right': 20, 'only_b_right': 41, 'p': 0.009853448195259268}]
+{'all_models_wrong': 7, 'any_wrong': 72, 'median_words_correct': 194.5, 'median_words_any_wrong': 126.0}
+{'human': [['at', -19.683539663083987], ['by', -18.86600870161969], ['after', -17.483584907038395], ['although', -16.046088349600442], ['first', -16.018204745189703], ['though', -15.102444904485008], ['and in', -14.31896848193572], ['is the', -14.305304796324508], ['described', -14.213106630520087], ['following', -13.726946320075704], ['critics', -12.565698337440946], ['sometimes', -12.39454552739217], ['of', -11.76474025186753], ['were', -11.756884688975818], ['generally', -11.624281103199854], ['most', -11.618967420106896], ['from', -11.598480835595963], ['or', -11.246645267844736], ['three', -11.089070397553522], ['later', -10.963841246872908]], 'ai': [['born on', 30.662044318531297], ['overall', 29.9668264386837], ['significant', 29.718087824042698], ['however', 27.484661264171518], ['despite', 26.82352487856474], ['including', 25.675093684728935], ['and', 22.533952567059984], ['who', 21.66060581698545], ['unique', 21.158713879796924], ['that', 20.308376330489626], ['known for', 20.26876423388185], ['born', 20.20736893338112], ['was born', 19.252973933177582], ['legacy', 18.75814807749005], ['overall the', 18.619790504279035], ['today', 18.416543048849206], ['also', 16.020850454092894], ['remains', 15.933412682070044], ['crucial', 15.797971481664845], ['an important', 15.75355240000079]]}

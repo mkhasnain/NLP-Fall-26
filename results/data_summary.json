@@ -1,0 +1,31 @@
+{
+  "rows_raw": 44138,
+  "raw_class_counts": {
+    "0": 22069,
+    "1": 22069
+  },
+  "removed_too_short": 64,
+  "texts_with_conflicting_labels": 0,
+  "removed_duplicates": 120,
+  "rows_clean": 43954,
+  "clean_class_counts": {
+    "1": 22069,
+    "0": 21885
+  },
+  "topic_pairs_found": 15576,
+  "median_pair_similarity": 0.3654215335845947,
+  "split": {
+    "test": {
+      "1": 2216,
+      "0": 2202
+    },
+    "train": {
+      "1": 17652,
+      "0": 17507
+    },
+    "val": {
+      "1": 2201,
+      "0": 2176
+    }
+  }
+}

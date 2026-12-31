@@ -1,0 +1,80 @@
+[
+  {
+    "dataset": "HC3",
+    "domain": "finance",
+    "human": 400,
+    "ai": 400
+  },
+  {
+    "dataset": "HC3",
+    "domain": "medicine",
+    "human": 400,
+    "ai": 400
+  },
+  {
+    "dataset": "HC3",
+    "domain": "open_qa",
+    "human": 400,
+    "ai": 400
+  },
+  {
+    "dataset": "HC3",
+    "domain": "reddit_eli5",
+    "human": 400,
+    "ai": 400
+  },
+  {
+    "dataset": "HC3",
+    "domain": "wiki_csai",
+    "human": 400,
+    "ai": 400
+  },
+  {
+    "dataset": "RAID",
+    "domain": "abstracts",
+    "human": 440,
+    "ai": 440
+  },
+  {
+    "dataset": "RAID",
+    "domain": "books",
+    "human": 440,
+    "ai": 440
+  },
+  {
+    "dataset": "RAID",
+    "domain": "news",
+    "human": 440,
+    "ai": 440
+  },
+  {
+    "dataset": "RAID",
+    "domain": "poetry",
+    "human": 440,
+    "ai": 440
+  },
+  {
+    "dataset": "RAID",
+    "domain": "recipes",
+    "human": 440,
+    "ai": 440
+  },
+  {
+    "dataset": "RAID",
+    "domain": "reddit",
+    "human": 440,
+    "ai": 440
+  },
+  {
+    "dataset": "RAID",
+    "domain": "reviews",
+    "human": 440,
+    "ai": 440
+  },
+  {
+    "dataset": "RAID",
+    "domain": "wiki",
+    "human": 440,
+    "ai": 440
+  }
+]

@@ -1,0 +1,9 @@
+.venv/
+.github/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+# raw third-party datasets: download links are in README.md
+data/raw/
+models/*_checkpoint.pt
+results/pip_*.log

@@ -1,0 +1,42 @@
+{
+  "config": {
+    "speed_test": false,
+    "epochs": 3,
+    "batch": 16,
+    "max_len": 512,
+    "lr": 2e-05
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_seconds": 302.1604804992676,
+      "train_loss": 0.12942643083063451,
+      "val_loss": 0.02294414166534453,
+      "val_acc": 0.9940598583504684,
+      "val_f1": 0.9940935938209905
+    },
+    {
+      "epoch": 2,
+      "train_seconds": 305.87637090682983,
+      "train_loss": 0.01582506529615615,
+      "val_loss": 0.028564679233164164,
+      "val_acc": 0.9936029243774275,
+      "val_f1": 0.993662290629244
+    },
+    {
+      "epoch": 3,
+      "train_seconds": 304.86396074295044,
+      "train_loss": 0.0027104301765516437,
+      "val_loss": 0.06378004598324159,
+      "val_acc": 0.989262051633539,
+      "val_f1": 0.9894358282760171
+    }
+  ],
+  "truncated_share": 0.05068403538212122,
+  "best_epoch": 1,
+  "train_seconds": 912.9008121490479,
+  "peak_gpu_gb": 2.684358144,
+  "parameters": 66955010,
+  "size_mb": 268.545089,
+  "gpu": "NVIDIA GeForce RTX 2060"
+}

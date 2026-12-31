@@ -1,0 +1,52 @@
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 48/100 [00:00<00:00, 471.90it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 983.12it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+device=cuda train=35159 steps/epoch=2198 truncated=5.1%
+epoch 1 step 200/2198 loss 0.4321 6.90 it/s
+epoch 1 step 400/2198 loss 0.1510 7.01 it/s
+epoch 1 step 600/2198 loss 0.1161 7.14 it/s
+epoch 1 step 800/2198 loss 0.0697 7.14 it/s
+epoch 1 step 1000/2198 loss 0.0827 7.26 it/s
+epoch 1 step 1200/2198 loss 0.0539 7.32 it/s
+epoch 1 step 1400/2198 loss 0.0674 7.29 it/s
+epoch 1 step 1600/2198 loss 0.0520 7.30 it/s
+epoch 1 step 1800/2198 loss 0.0440 7.29 it/s
+epoch 1 step 2000/2198 loss 0.0261 7.28 it/s
+{'epoch': 1, 'train_seconds': 302.1604804992676, 'train_loss': 0.12942643083063451, 'val_loss': 0.02294414166534453, 'val_acc': 0.9940598583504684, 'val_f1': 0.9940935938209905}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.68s/it]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.68s/it]
+epoch 2 step 200/2198 loss 0.0112 7.11 it/s
+epoch 2 step 400/2198 loss 0.0115 7.12 it/s
+epoch 2 step 600/2198 loss 0.0457 7.14 it/s
+epoch 2 step 800/2198 loss 0.0105 7.14 it/s
+epoch 2 step 1000/2198 loss 0.0069 7.13 it/s
+epoch 2 step 1200/2198 loss 0.0005 7.16 it/s
+epoch 2 step 1400/2198 loss 0.0388 7.13 it/s
+epoch 2 step 1600/2198 loss 0.0083 7.20 it/s
+epoch 2 step 1800/2198 loss 0.0174 7.20 it/s
+epoch 2 step 2000/2198 loss 0.0043 7.19 it/s
+{'epoch': 2, 'train_seconds': 305.87637090682983, 'train_loss': 0.01582506529615615, 'val_loss': 0.028564679233164164, 'val_acc': 0.9936029243774275, 'val_f1': 0.993662290629244}
+epoch 3 step 200/2198 loss 0.0068 7.15 it/s
+epoch 3 step 400/2198 loss 0.0039 7.10 it/s
+epoch 3 step 600/2198 loss 0.0071 7.20 it/s
+epoch 3 step 800/2198 loss 0.0001 7.13 it/s
+epoch 3 step 1000/2198 loss 0.0001 7.11 it/s
+epoch 3 step 1200/2198 loss 0.0075 7.17 it/s
+epoch 3 step 1400/2198 loss 0.0001 7.20 it/s
+epoch 3 step 1600/2198 loss 0.0069 7.23 it/s
+epoch 3 step 1800/2198 loss 0.0001 7.22 it/s
+epoch 3 step 2000/2198 loss 0.0000 7.20 it/s
+{'epoch': 3, 'train_seconds': 304.86396074295044, 'train_loss': 0.0027104301765516437, 'val_loss': 0.06378004598324159, 'val_acc': 0.989262051633539, 'val_f1': 0.9894358282760171}
